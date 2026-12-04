@@ -13,9 +13,9 @@ Requirements: SQL Server (any recent version) and SSMS or Azure Data Studio, on 
 
 Run the scripts in this order, each one completely, without errors:
 
-1. `db/01\_schema.sql`: drops and creates the `VetClinic` database, all tables and constraints (can be run again)
-2. `db/02\_seed.sql`: inserts the sample data
-3. `db/03\_logic.sql`: creates the views and procedures, runs the 5 report queries and the EXEC demos (one demo is expected to fail on purpose)
+1. `db/01_schema.sql`: drops and creates the `VetClinic` database, all tables and constraints (can be run again)
+2. `db/02_seed.sql`: inserts the sample data
+3. `db/03_logic.sql`: creates the views and procedures, runs the 5 report queries and the EXEC demos (one demo is expected to fail on purpose)
 
 ## Documentation
 
